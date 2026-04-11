@@ -7,7 +7,6 @@
 
 ---
 
-## Problem Solving
-[![Solved.ac Profile](http://mazassumnida.wtf/api/v2/generate_badge?boj=백준아이디)](https://solved.ac/백준아이디)
+[![Solved.ac Profile](http://mazassumnida.wtf/api/v2/generate_badge?boj=surt321)](https://solved.ac/surt321)
 
-![mazandi profile](http://mazandi.herokuapp.com/api?handle=백준아이디&theme=warm)
+![mazandi profile](http://mazandi.herokuapp.com/api?handle=surt321&theme=warm)
