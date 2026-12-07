@@ -1,36 +1,65 @@
 # Seong Ho Jeon (전성호)
 
-Electronic Engineering, Kyung Hee University  
+B.S. Electronic Engineering, Kyung Hee University (2021 ~)
 Undergraduate Researcher at WIN Lab
 
-Interested in AI systems, efficient inference, and hardware–software co-design.
+**Research Interests:** AI Systems · Efficient LLM Inference · AI Accelerators · Reinforcement Learning
 
-## Research & Projects
+---
 
-**[Cross-Model KV Cache Reuse and Compression](https://github.com/pancake-ho/KV-cache)**
+## 🎓 Experience
 
-Device-edge LLM serving with KV cache reuse, low-bit compression, and cross-model KV transfer.
+- **WIN Lab, Kyung Hee University** | Undergraduate Researcher | March 2025 – Present
+- **LG Aimers 8th Cohort** | LLM Quantization · **Top 5% (29/628 teams)** | Jan 2026 - Feb 2026
+- **SK mySUNI SUNNY C 4th Cohort** | LLM-based Software Test Automation | June 2025 - Sep 2025
+- **2026 KNU IDEC Creative Circuit Design Challenge** | Digital System Design | July 2026 - Nov 2026
+  
+---
 
+## 🏆 Awards
+
+- **Bronze Award (IDEC Center Director's Award)** | 2026 KNU IDEC Creative Circuit Design Challenge | Nov 2026
+- **Encouragement Award** | 2026 AI Smart Campus Challenge | Nov 2026
+
+---
+
+## 📄 Research Papers
+
+- **Battery-Aware Two-Timescale Optimization for UAV-Assisted Video Delivery in Vehicular Networks**  
+  *First Author · Under Review, IEEE ICC 2027*
+
+---
+
+## 🔬 Selected Projects
+
+**[Cross-Model KV Cache Reuse and Compression for Device-Edge LLM Serving with LoRA](https://github.com/pancake-ho/KV-cache)**  
 *Capstone Design, 2026*
 
-**[Battery-Aware Two-Timescale Optimization for UAV-Assisted Video Delivery](https://github.com/pancake-ho/Lyapunov_RL_based_UAV_delivery)**
+- Built LoRA-based cross-model KV mapping, semantic cache reuse, 5-bit Triton bitpacking, and a device-edge serving pipeline.
+- Reduced mean TTFT by **22.0%** while improving QA F1 by **9.1 points** over linear mapping.
+- Increased cache hits from **30/192 to 192/192** under a 4 GiB cache budget compared with BF16 KV.
 
-Lyapunov optimization and hierarchical reinforcement learning for resource allocation in vehicular networks.
+**[PULSE: PPO-Guided Winograd CNN Accelerator](https://github.com/pancake-ho/idec-2026)**  
+*2026 KNU IDEC Creative Circuit Design Challenge — Bronze Award*
 
-*First-author submission to IEEE ICC 2027*
+- Applied PPO to hardware design space exploration for MNIST inference and DASH video quality classification.
+- Achieved **59.4% smaller cell area** and **37.2% fewer inference cycles** with **99.0% accuracy** on the competition MNIST test set.
 
-**[PULSE: PPO-Guided Winograd CNN Accelerator](https://github.com/pancake-ho/idec-2026)**
+**[EXAONE 4.0 1.2B Quantization & Serving Optimization](https://github.com/pancake-ho/Aimers_8th)**  
+*LG Aimers 8th Cohort — Top 5%*
 
-Resource-efficient CNN accelerator design with reinforcement learning-based design space exploration.
+- Conducted W8A8 quantization (vLLM, llm-compressor), multi-domain calibration dataset construction, and AutoRound / LoRA / QLoRA ablations.
 
-*Bronze Award, IDEC 2026 Circuit Design Challenge*
+**DRAM-Based BNN Inference Accelerator**  
+*IDEC MyChip MPW Submission, 2026*
 
-## Technical Interests
+- Designed controller and DRAM custom layouts and completed DRC/LVS verification for MPW submission.
 
-- LLM Inference & Memory Optimization
-- GPU Computing & AI Accelerators
-- Reinforcement Learning & System Optimization
+---
 
-## Tools
+## 🛠️ Tech Stack
 
-Python · C/C++ · SystemVerilog · PyTorch · CUDA · Triton · Linux
+- **Languages:** Python, C/C++, Verilog, SystemVerilog
+- **AI & GPU:** PyTorch, CUDA, Triton, vLLM
+- **Hardware & EDA:** Cadence, Vivado, OpenROAD
+- **Environment:** Linux, Slurm, Docker, Git
