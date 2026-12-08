@@ -10,7 +10,7 @@ Undergraduate Researcher at WIN Lab
 ## 🎓 Experience
 
 - **WIN Lab, Kyung Hee University** | Undergraduate Researcher | March 2025 – Present
-- **LG Aimers 8th Cohort** | LLM Quantization · **Top 5% (29/628 teams)** | Jan 2026 - Feb 2026
+- **LG Aimers 8th Cohort** | LLM Quantization · **Top 7% (39/628 teams)** | Jan 2026 - Feb 2026
 - **SK mySUNI SUNNY C 4th Cohort** | LLM-based Software Test Automation | June 2025 - Sep 2025
 - **2026 KNU IDEC Creative Circuit Design Challenge** | Digital System Design | July 2026 - Nov 2026
   
@@ -46,7 +46,7 @@ Undergraduate Researcher at WIN Lab
 - Achieved **59.4% smaller cell area** and **37.2% fewer inference cycles** with **99.0% accuracy** on the competition MNIST test set.
 
 **[EXAONE 4.0 1.2B Quantization & Serving Optimization](https://github.com/pancake-ho/Aimers_8th)**  
-*LG Aimers 8th Cohort — Top 5%*
+*LG Aimers 8th Cohort — Top 7%*
 
 - Conducted W8A8 quantization (vLLM, llm-compressor), multi-domain calibration dataset construction, and AutoRound / LoRA / QLoRA ablations.
 
