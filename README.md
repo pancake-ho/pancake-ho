@@ -33,7 +33,7 @@ Undergraduate Researcher at WIN Lab
 ## 🔬 Selected Projects
 
 **[Cross-Model KV Cache Reuse and Compression for Device-Edge LLM Serving with LoRA](https://github.com/pancake-ho/KV-cache)**  
-*Capstone Design, 2026*
+*Capstone Design (Undergraduate Thesis), 2026*
 
 - Built LoRA-based cross-model KV mapping, semantic cache reuse, 5-bit Triton bitpacking, and a device-edge serving pipeline.
 - Reduced mean TTFT by **22.0%** while improving QA F1 by **9.1 points** over linear mapping.
