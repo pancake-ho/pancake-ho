@@ -56,9 +56,10 @@ Undergraduate Researcher at WIN Lab
 - Designed controller and DRAM custom layouts and completed DRC/LVS verification for MPW submission.
 
 **[PPO-Based Low-Latency Live Streaming](https://github.com/pancake-ho/AISmartCampus-2026)**  
-*SmartAICampus 2026 · Team WINLiveSync*
+*SmartAICampus 2026 — Encouragement Award (Team WINLiveSync)*
 
 - Built a browser-based DASH testbed to validate joint PPO control of bitrate, playback speed, and chunk skipping under emulated wireless conditions.
+- At **40 dB SNR**, vs. dash.js ABR, increased average bitrate from **2.438 to 3.607 Mbps**, reduced live latency from **7.16 to 6.63 s**, and cut cumulative stall time from **4.2 to 1.3 s**.
 
 ---
 
